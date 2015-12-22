@@ -5,15 +5,19 @@
 
 ####How to build
 
+Prerequisites:
+
+- Installed libftd2xx driver.
+
+- Installed libusb2can driver.
+
+#####kernel driver
+* `cd kernel; make`
+
+#####user space deamon (ux2cand)
+* `cd userspace; make`
+
 Tested on Ubuntu 10.04 as host system.
-
-Installed libftd2xx driver.
-
-Installed libusb2can driver.
-
-kernel driver: TBD
-
-user space deamon (ux2cand): TBD
 
 ####How to setup
 
@@ -50,7 +54,5 @@ Under this directory three pipes can be found:
 * status -> for updating kernel space CAN status
 * conf - for updating kernel space CAN configuration
 
-####How to use
 
-TBD
 
